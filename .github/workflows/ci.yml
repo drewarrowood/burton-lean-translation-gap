@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: lake build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: true
+          test: false
+          lint: false
+          use-mathlib-cache: false
+      - name: no sorry in the library
+        run: |
+          if grep -RIn --include='*.lean' -E '(^|[^A-Za-z0-9_])sorry([^A-Za-z0-9_]|$)' BurtonTranslationGap BurtonTranslationGap.lean; then
+            echo "found sorry"
+            exit 1
+          fi
+      - name: recorded axioms match
+        run: |
+          source "$HOME/.elan/env"
+          lake env lean BurtonTranslationGap/AxiomsReport.lean > /tmp/burton-axioms-raw.txt 2>&1
+          diff -u AXIOMS.txt /tmp/burton-axioms-raw.txt

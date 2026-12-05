@@ -1,0 +1,19 @@
+'BurtonTranslationGap.neither_entails_the_other' does not depend on any axioms
+'BurtonTranslationGap.certificate_does_not_transfer' does not depend on any axioms
+'BurtonTranslationGap.freedom_statement_diff' does not depend on any axioms
+'BurtonTranslationGap.freedom_renderings_not_equivalent' does not depend on any axioms
+'BurtonTranslationGap.freedom_neither_entails_the_other' does not depend on any axioms
+'BurtonTranslationGap.freedom_certificate_does_not_transfer' does not depend on any axioms
+'BurtonTranslationGap.freedomAsPractical_is_KantPracticalFreedom' does not depend on any axioms
+'BurtonTranslationGap.freedomAsContingency_iff_ContingentAct' does not depend on any axioms
+'BurtonTranslationGap.contingencyOnly_frame_is_universal' does not depend on any axioms
+'BurtonTranslationGap.practical_witness_compatible_with_universal_scott' does not depend on any axioms
+'BurtonTranslationGap.contingency_witness_incompatible_with_universal_scott' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BurtonTranslationGap.practical_independent_of_universal_scott' does not depend on any axioms
+'BurtonTranslationGap.universal_scott_refutes_every_contingent_proposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BurtonTranslationGap.frame_splits_freedom_renderings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurtonTranslationGap.cited_S5_scott_does_not_rule_out_ContingentR' depends on axioms: [propext]
