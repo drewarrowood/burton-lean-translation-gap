@@ -1,0 +1,18 @@
+import BurtonTranslationGap.ScottFrame
+
+-- Kernel dependencies of the main results. The lines are recorded in `AXIOMS.txt`.
+#print axioms BurtonTranslationGap.neither_entails_the_other
+#print axioms BurtonTranslationGap.certificate_does_not_transfer
+#print axioms BurtonTranslationGap.freedom_statement_diff
+#print axioms BurtonTranslationGap.freedom_renderings_not_equivalent
+#print axioms BurtonTranslationGap.freedom_neither_entails_the_other
+#print axioms BurtonTranslationGap.freedom_certificate_does_not_transfer
+#print axioms BurtonTranslationGap.freedomAsPractical_is_KantPracticalFreedom
+#print axioms BurtonTranslationGap.freedomAsContingency_iff_ContingentAct
+#print axioms BurtonTranslationGap.contingencyOnly_frame_is_universal
+#print axioms BurtonTranslationGap.practical_witness_compatible_with_universal_scott
+#print axioms BurtonTranslationGap.contingency_witness_incompatible_with_universal_scott
+#print axioms BurtonTranslationGap.practical_independent_of_universal_scott
+#print axioms BurtonTranslationGap.universal_scott_refutes_every_contingent_proposition
+#print axioms BurtonTranslationGap.frame_splits_freedom_renderings
+#print axioms BurtonTranslationGap.cited_S5_scott_does_not_rule_out_ContingentR
